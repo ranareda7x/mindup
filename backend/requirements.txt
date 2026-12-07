@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+openai>=1.40
+pydantic>=2
+scikit-learn>=1.5
+pandas
+numpy
+joblib
+python-dotenv
+pytest
+httpx
